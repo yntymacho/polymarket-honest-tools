@@ -1,0 +1,42 @@
+{
+  "name": "polymarket-honest-tools",
+  "version": "1.0.0",
+  "description": "Honest Polymarket & on-chain research tooling — copy-trade validator, demo prediction-market cockpit, and a pump.fun wallet scanner. Simulates real fills/fees/settlement and reports negative results too.",
+  "license": "MIT",
+  "author": "yntymacho",
+  "type": "commonjs",
+  "keywords": [
+    "polymarket",
+    "prediction-markets",
+    "copy-trading",
+    "solana",
+    "pump-fun",
+    "backtest",
+    "on-chain"
+  ],
+  "scripts": {
+    "build": "tsc",
+    "copytrade": "ts-node src/copytrade/run.ts",
+    "oracle:snapshot": "ts-node src/oracle/snapshot.ts",
+    "oracle:auto": "ts-node src/oracle/autopilot.ts",
+    "oracle:report": "ts-node src/oracle/report.ts",
+    "oracle:dash": "ts-node src/oracle/dashboard.ts",
+    "oracle:trade": "ts-node src/oracle/trade.ts",
+    "oracle:selftest": "ts-node src/oracle/selftest.ts",
+    "pump:collect": "ts-node src/pumpfun/collector.ts",
+    "pump:analyze": "ts-node src/pumpfun/analyze.ts",
+    "pump:validate": "ts-node src/pumpfun/validate.ts",
+    "pump:cohort": "ts-node src/pumpfun/cohort.ts",
+    "pump:watch": "ts-node src/pumpfun/watch.ts",
+    "pump:wallet": "ts-node src/pumpfun/wallet.ts"
+  },
+  "dependencies": {
+    "axios": "^1.7.9",
+    "dotenv": "^16.4.7"
+  },
+  "devDependencies": {
+    "@types/node": "^22.10.10",
+    "ts-node": "^10.9.2",
+    "typescript": "^5.7.3"
+  }
+}

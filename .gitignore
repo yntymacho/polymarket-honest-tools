@@ -1,0 +1,47 @@
+# ── Dependencies / build ──────────────────────────────────────────────
+node_modules/
+dist/
+build/
+out/
+*.tsbuildinfo
+
+# ── Secrets — NEVER COMMIT ────────────────────────────────────────────
+.env
+.env.*
+!.env.example
+*.key
+*.pem
+secrets.json
+
+# ── Runtime state & demo output (regenerated; not for git) ────────────
+*-journal/
+oracle-journal/
+*_state.json
+oracle_state.json
+oracle_trades.csv
+copytrade-results/
+data/pumpfun/
+*.jsonl
+
+# ── Archives & binaries ───────────────────────────────────────────────
+*.zip
+*.tgz
+*.tar.gz
+*.bak
+.tmp_*
+*.tmp
+*.temp
+
+# ── Logs ──────────────────────────────────────────────────────────────
+logs/
+*.log
+dash.log
+npm-debug.log*
+
+# ── Editor / OS ───────────────────────────────────────────────────────
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+.eslintcache
+.prettiercache
